@@ -1,12 +1,14 @@
 # Leonardo Péres Dias
 
-**Engineering student · Applied mathematics & computing**
+**Applied mathematics · Computer engineering · Scientific computing**
 
 École Polytechnique (France) · Double degree with ITA — Instituto Tecnológico de Aeronáutica (Brazil)
 
-[Personal website & technical writing](https://leopers.dev/) · [Repositories](https://github.com/leopers?tab=repositories)
+[Personal website](https://leopers.dev/) · [Repositories](https://github.com/leopers?tab=repositories)
 
-I'm a Brazilian computer engineering student currently pursuing the engineering cycle at École Polytechnique. My interests lie at the intersection of mathematical modelling, algorithms and the systems that put them into practice. I particularly enjoy problems that connect rigorous theory with numerical experiments and efficient implementations.
+I'm a Brazilian engineering student in the double-degree programme between École Polytechnique and ITA. My academic work combines probability, statistics, optimization and numerical methods with a background in computer engineering, telecommunications and algorithms.
+
+I'm particularly drawn to stochastic modelling, quantitative research and signal processing: understanding a mathematical problem, developing an algorithm for it, and turning that algorithm into an efficient, testable implementation. Python and C++ are my main tools for exploring these ideas.
 
 ## Technical interests
 
@@ -19,14 +21,13 @@ I'm a Brazilian computer engineering student currently pursuing the engineering 
 
 ## Selected projects
 
-| Project | Description | Technologies |
+| Project | Focus | What it explores |
 | :--- | :--- | :--- |
-| **[ChannelKit](https://github.com/leopers/ChannelKit)** | Telecommunications toolbox for channel coding and noise modelling, with Python integration for simulation. | C++, Python |
-| **[Constrained Sampling](https://github.com/leopers/constrained-sampling)** | Experimental implementation of primal-dual Langevin Monte Carlo for Gaussian sampling under support constraints. | Python, PyTorch |
-| **[Semantic Segmentation](https://github.com/leopers/semantic-seg-comparison)** | Comparison of classical GrabCut segmentation with a lightweight neural encoder-decoder. | PyTorch, OpenCV |
-| **[Visual Tracking for UAVs](https://github.com/leopers/YOLOv8-Kalman-for-UAV)** | Fiducial marker detection using YOLOv8 and Kalman filtering for state estimation and tracking. | Python, OpenCV |
-| **[Evolutionary PID Tuning](https://github.com/leopers/genetic-PID-tunning)** | Comparison of genetic optimization with Ziegler–Nichols tuning for PID controllers. | Python, NumPy |
-| **[Programmable Logic Devices](https://github.com/leopers/Programmable-Logic-Devices)** | Digital design and low-level programming coursework from ITA. | Verilog, Assembly |
+| **[Constrained Sampling](https://github.com/leopers/constrained-sampling)** | Stochastic simulation · PyTorch | Primal-dual Langevin Monte Carlo; sampling Gaussian distributions under support constraints. |
+| **[ChannelKit](https://github.com/leopers/ChannelKit)** | Signal processing · C++ / Python | A telecommunications toolbox for channel coding, noise models and simulation. |
+| **[Evolutionary PID Tuning](https://github.com/leopers/genetic-PID-tunning)** | Optimization · Python | Genetic search versus Ziegler–Nichols tuning, evaluated through closed-loop system responses. |
+| **[State Estimation for UAVs](https://github.com/leopers/YOLOv8-Kalman-for-UAV)** | Estimation · Python | A constant-velocity Kalman filter coupled with YOLOv8 for tracking visual references through intermittent detections. |
+| **[Coffio](https://github.com/leopers/coffio)** | Embedded systems · C++ | Self-contained ESP8266 firmware with an HTTP server, event loop and scheduler for controlling a connected appliance. |
 
 ## Languages & tools
 
@@ -48,8 +49,4 @@ I'm a Brazilian computer engineering student currently pursuing the engineering 
 
 <sub>Snapshot: December 2026. Based on GitHub's primary-language classification of 22 public, non-fork repositories; the counts describe repositories, not lines of code or proficiency.</sub>
 
-## Beyond code
-
-I maintain **[Archivum](https://leopers.dev/)**, a personal learning archive where I write about mathematics, computation, projects and music.
-
-Portuguese · English · French
+**Spoken languages:** Portuguese · English · French
