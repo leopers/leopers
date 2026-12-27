@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="232" viewBox="0 0 760 232" role="img" aria-labelledby="title desc">
+<title id="title">Public repository language mix</title>
+<desc id="desc">22 non-fork public repositories: Python 8, C++ 6, Jupyter Notebook 2, other 6. Other includes Dart, Go, JavaScript, Lua, MDX and Verilog.</desc>
+<rect x="0.5" y="0.5" width="759" height="231" rx="14" fill="#101820" stroke="#304050"/>
+<g font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+<text x="26" y="35" font-size="18" font-weight="650" fill="#F1F5F9">Repository language mix</text>
+<text x="734" y="35" font-size="12" text-anchor="end" fill="#A5B5C4">22 repositories</text>
+<text x="26" y="58" font-size="12" fill="#A5B5C4">Primary language · public, non-fork repositories</text>
+<defs><clipPath id="bar"><rect x="26" y="77" width="708" height="27" rx="6"/></clipPath></defs>
+<g clip-path="url(#bar)">
+<rect x="26" y="77" width="257.45" height="27" fill="#72B6EB"/>
+<rect x="283.45" y="77" width="193.09" height="27" fill="#BAA4F5"/>
+<rect x="476.54" y="77" width="64.36" height="27" fill="#E8B979"/>
+<rect x="540.9" y="77" width="193.1" height="27" fill="#667C8D"/>
+</g>
+<g font-size="14" fill="#E5EDF4">
+<rect x="26" y="124" width="11" height="11" rx="2" fill="#72B6EB"/><text x="46" y="134">Python</text><text x="334" y="134" text-anchor="end" font-weight="650">8</text>
+<rect x="402" y="124" width="11" height="11" rx="2" fill="#BAA4F5"/><text x="422" y="134">C++</text><text x="734" y="134" text-anchor="end" font-weight="650">6</text>
+<rect x="26" y="157" width="11" height="11" rx="2" fill="#E8B979"/><text x="46" y="167">Jupyter Notebook</text><text x="334" y="167" text-anchor="end" font-weight="650">2</text>
+<rect x="402" y="157" width="11" height="11" rx="2" fill="#667C8D"/><text x="422" y="167">Other</text><text x="734" y="167" text-anchor="end" font-weight="650">6</text>
+</g>
+<path d="M26 185 H734" stroke="#304050"/>
+<text x="26" y="209" font-size="12" fill="#A5B5C4">Other: Dart, Go, JavaScript, Lua, MDX and Verilog</text>
+</g>
+</svg>
