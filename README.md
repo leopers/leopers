@@ -36,7 +36,7 @@ I'm particularly drawn to stochastic modelling, quantitative research and signal
 | :--- | :--- | :--- |
 | **[Constrained Sampling](https://github.com/leopers/constrained-sampling)** | Stochastic simulation · PyTorch | Primal-dual Langevin Monte Carlo; sampling Gaussian distributions under support constraints. |
 | **[ChannelKit](https://github.com/leopers/ChannelKit)** | Signal processing · C++ / Python | A telecommunications toolbox for channel coding, noise models and simulation. |
-| **[Evolutionary PID Tuning](https://github.com/leopers/genetic-PID-tunning)** | Optimization · Python | Genetic search versus Ziegler–Nichols tuning, evaluated through closed-loop system responses. |
+| **[Semantic Segmentation Comparison](https://github.com/leopers/semantic-seg-comparison)** | Computer vision · PyTorch / OpenCV | A controlled comparison of classical GrabCut and a lightweight U-Net for binary semantic segmentation on the Oxford-IIIT Pet Dataset. |
 | **[State Estimation for UAVs](https://github.com/leopers/YOLOv8-Kalman-for-UAV)** | Estimation · Python | A constant-velocity Kalman filter coupled with YOLOv8 for tracking visual references through intermittent detections. |
 | **[Coffio](https://github.com/leopers/coffio)** | Embedded systems · C++ | Self-contained ESP8266 firmware with an HTTP server, event loop and scheduler for controlling a connected appliance. |
 
