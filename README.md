@@ -2,9 +2,22 @@
 
 **Applied mathematics · Computer engineering · Scientific computing**
 
-École Polytechnique (France) · Double degree with ITA — Instituto Tecnológico de Aeronáutica (Brazil)
-
 [Personal website](https://leopers.dev/) · [Repositories](https://github.com/leopers?tab=repositories)
+
+<table>
+  <tr>
+    <td align="center" width="240">
+      <a href="https://www.polytechnique.edu/"><img src="https://raw.githubusercontent.com/leopers/archivum/main/public/institutions/ecole-polytechnique.png" alt="École Polytechnique logo" height="68" /></a>
+    </td>
+    <td align="center" width="240">
+      <a href="https://www.ita.br/"><img src="https://raw.githubusercontent.com/leopers/archivum/main/public/institutions/ita.webp" alt="ITA logo" height="60" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>🇫🇷 École Polytechnique</strong><br/>Cycle Ingénieur</td>
+    <td align="center"><strong>🇧🇷 ITA</strong><br/>Computer Engineering · Double degree</td>
+  </tr>
+</table>
 
 I'm a Brazilian engineering student in the double-degree programme between École Polytechnique and ITA. My academic work combines probability, statistics, optimization and numerical methods with a background in computer engineering, telecommunications and algorithms.
 
@@ -12,12 +25,10 @@ I'm particularly drawn to stochastic modelling, quantitative research and signal
 
 ## Technical interests
 
-| Applied mathematics | Signal processing & systems |
-| :--- | :--- |
-| Probability, statistics and stochastic processes | Digital signal processing and communications |
-| Optimization and Monte Carlo methods | Computer architecture and digital design |
-| Statistical learning and quantitative modelling | C++ and performance-oriented computing |
-| Computer vision and machine learning | Formal verification and algorithms |
+- **Applied mathematics & quantitative research** — probability, stochastic processes, statistical inference, optimization, Monte Carlo methods and financial modelling.
+- **Signal processing & telecommunications** — digital communications, detection and estimation, channel coding and interference mitigation.
+- **Machine learning & scientific computing** — statistical learning, numerical simulation, computer vision and learning-based signal processing.
+- **Computer systems & hardware** — algorithms, efficient C++, computer architecture, embedded systems, FPGA and formal verification.
 
 ## Selected projects
 
@@ -49,4 +60,4 @@ I'm particularly drawn to stochastic modelling, quantitative research and signal
 
 <sub>Snapshot: December 2026. Based on GitHub's primary-language classification of 22 public, non-fork repositories; the counts describe repositories, not lines of code or proficiency.</sub>
 
-**Spoken languages:** Portuguese · English · French
+**Spoken languages:** 🇧🇷 Portuguese · 🇬🇧 English · 🇫🇷 French
